@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-27T16:35:00+05:30",
+ "checked_at": "2026-11-28T11:18:00+05:30",
  "stores_checked": [
   "Amazon.in",
   "Flipkart",
@@ -9,16 +9,13 @@
   "naturaltein.in",
   "superyou.in",
   "livemille.com",
-  "thewholetruthfoods.com",
   "onlywhatsneeded.in",
-  "muscleblaze.com",
   "truebasics.com",
-  "HealthKart",
   "Nutrabay",
   "Tata 1mg",
   "BigBasket"
  ],
- "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket Bengaluru prices and vary by city. This check (4:35 pm IST, 27 Nov) re-read every listed store: Amazon.in, Flipkart, the brand websites (Nakpro, AS-IT-IS, Yogabar, Naturaltein, SuperYou, Mille, The Whole Truth, Only What's Needed, MuscleBlaze, TrueBasics), HealthKart, Nutrabay, Tata 1mg and BigBasket.",
+ "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (28 Nov) re-read Amazon.in and Flipkart in full, plus Nakpro, Yogabar, SuperYou, Only What's Needed, TrueBasics, Nutrabay, Tata 1mg and BigBasket. AS-IT-IS, Naturaltein and Mille were only partly re-checked (prices for the default pack sizes matched; other sizes keep their last prices). The Whole Truth, MuscleBlaze and HealthKart prices could not be confirmed this run and are from the 27 Nov check.",
  "products": [
   {
    "id": "nakpro-perform",
@@ -466,7 +463,7 @@
      "store": "truebasics.com",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 3899,
+     "price": 3599,
      "seller": "TrueBasics (brand)",
      "url": "https://www.truebasics.com/sv/truebasics-clean-raw-whey-concentrate/SP-136503"
     },
@@ -584,14 +581,6 @@
      "price": 5249,
      "seller": "Yogabar",
      "url": "https://www.flipkart.com/yogabar-whey-protein-concentrate-2kg-27g-per-serve-unflavoured-powder/p/itmc8792ce73e4c9?pid=PSLHGKJPYAYGPDQ5"
-    },
-    {
-     "store": "yogabars.in",
-     "size_kg": 1,
-     "flavour": "Unflavoured",
-     "price": 2599,
-     "seller": "Yogabar (brand)",
-     "url": "https://www.yogabars.in/products/proclean-whey-protein-concentrate-1kg?variant=44903421640876"
     }
    ]
   },
@@ -962,14 +951,6 @@
      "url": "https://www.amazon.in/dp/B0B8MTNKX2"
     },
     {
-     "store": "Flipkart",
-     "size_kg": 1,
-     "flavour": "Chocolate Biscoff",
-     "price": 4199,
-     "seller": "Naturaltein (brand)",
-     "url": "https://www.flipkart.com/naturaltein-natural-whey-protein-concentrate-chocolate-bis-coff-1-kg-naturally-flavored/p/itmc967f827f9cc5?pid=PSLHF6CDWZHT2G7A"
-    },
-    {
      "store": "naturaltein.in",
      "size_kg": 1,
      "flavour": "Chocolate",
@@ -1070,23 +1051,6 @@
      "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B0FLDZD6BW",
      "third_party": false
-    },
-    {
-     "store": "superyou.in",
-     "size_kg": 1,
-     "flavour": "Unflavoured",
-     "price": 1899,
-     "seller": "SuperYou (brand)",
-     "url": "https://superyou.in/products/unflavoured-1-kg-fermented-yeast-protein?variant=50313999843618"
-    },
-    {
-     "store": "superyou.in",
-     "size_kg": 2,
-     "flavour": "Unflavoured",
-     "price": 3775,
-     "seller": "SuperYou (brand)",
-     "url": "https://superyou.in/products/unflavoured-fermented-yeast-protein-1kg-jar-x-2?variant=67413683896610",
-     "pack_note": "2 × 1 kg jars"
     }
    ]
   },
@@ -1100,49 +1064,6 @@
    "sweetener": "Monk fruit",
    "flags": [],
    "offers": [
-    {
-     "store": "Amazon",
-     "size_kg": 1,
-     "flavour": "Chocolate",
-     "price": 2099,
-     "seller": "RK World Infocom",
-     "url": "https://www.amazon.in/dp/B0FJS2C333",
-     "third_party": false
-    },
-    {
-     "store": "superyou.in",
-     "size_kg": 1,
-     "flavour": "Chocolate",
-     "price": 2099,
-     "seller": "SuperYou (brand)",
-     "url": "https://superyou.in/products/chocolate-protein-powder?variant=50150697140514"
-    },
-    {
-     "store": "superyou.in",
-     "size_kg": 2,
-     "flavour": "Chocolate",
-     "price": 4175,
-     "seller": "SuperYou (brand)",
-     "url": "https://superyou.in/products/chocolate-fermented-yeast-protein-1kg-jar-x-2?variant=67413509931298",
-     "pack_note": "2 × 1 kg jars"
-    },
-    {
-     "store": "superyou.in",
-     "size_kg": 1,
-     "flavour": "Cold Coffee",
-     "price": 2099,
-     "seller": "SuperYou (brand)",
-     "url": "https://superyou.in/products/coffee-protein-powder?variant=50155875041570"
-    },
-    {
-     "store": "superyou.in",
-     "size_kg": 2,
-     "flavour": "Cold Coffee",
-     "price": 4175,
-     "seller": "SuperYou (brand)",
-     "url": "https://superyou.in/products/cold-coffee-fermented-yeast-protein-1kg-jar-x-2?variant=67413529788706",
-     "pack_note": "2 × 1 kg jars"
-    },
     {
      "store": "HealthKart",
      "size_kg": 1,
@@ -1214,14 +1135,6 @@
      "price": 2639,
      "seller": "Amazon Retail",
      "url": "https://www.amazon.in/dp/B0H4VZRTJM"
-    },
-    {
-     "store": "livemille.com",
-     "size_kg": 0.5,
-     "flavour": "Unflavoured",
-     "price": 1424,
-     "seller": "Mille (brand)",
-     "url": "https://livemille.com/products/unflavoured-protein?variant=45440443580613"
     },
     {
      "store": "Amazon",
@@ -1298,27 +1211,10 @@
    "flags": [],
    "offers": [
     {
-     "store": "yogabars.in",
-     "size_kg": 1,
-     "flavour": "Unflavoured",
-     "price": 1899,
-     "seller": "Yogabar (brand)",
-     "url": "https://www.yogabars.in/products/fermented-yeast-protein-500gm-unflavoured?variant=46647921049772",
-     "pack_note": "2 × 500 g"
-    },
-    {
-     "store": "yogabars.in",
-     "size_kg": 0.5,
-     "flavour": "Unflavoured",
-     "price": 999,
-     "seller": "Yogabar (brand)",
-     "url": "https://www.yogabars.in/products/fermented-yeast-protein-500gm-unflavoured?variant=46647921017004"
-    },
-    {
      "store": "Flipkart",
      "size_kg": 0.5,
      "flavour": "Unflavoured",
-     "price": 999,
+     "price": 1099,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/yogabar-fermented-31g-protein-powderpdcaas-1absorption-no-bloating-gut-friendly-yeast/p/itm461f1cc27f975?pid=PSLHZHWQDGMNGDS8",
      "third_party": true
@@ -1353,27 +1249,10 @@
    "flags": [],
    "offers": [
     {
-     "store": "yogabars.in",
-     "size_kg": 1,
-     "flavour": "Chocolate",
-     "price": 1799,
-     "seller": "Yogabar (brand)",
-     "url": "https://www.yogabars.in/products/fermented-yeast-protein-chocolate?variant=46647914725548",
-     "pack_note": "2 × 500 g"
-    },
-    {
-     "store": "yogabars.in",
-     "size_kg": 0.5,
-     "flavour": "Chocolate",
-     "price": 999,
-     "seller": "Yogabar (brand)",
-     "url": "https://www.yogabars.in/products/fermented-yeast-protein-chocolate?variant=46647914692780"
-    },
-    {
      "store": "Flipkart",
      "size_kg": 0.5,
      "flavour": "Chocolate",
-     "price": 999,
+     "price": 1099,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/yogabar-fermented-26g-protein-powderpdcaas-1absorption-no-bloating-gut-friendly-yeast/p/itm5b9950f31ea29?pid=PSLHZHWQN6MCZBCW",
      "third_party": true
@@ -1619,7 +1498,7 @@
      "store": "Amazon",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 493,
+     "price": 449,
      "seller": "NAKPRO Nutrition",
      "url": "https://www.amazon.in/dp/B07WN552H2"
     },
@@ -1627,7 +1506,7 @@
      "store": "Amazon",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 469,
+     "price": 499,
      "seller": "NAKPRO Nutrition",
      "url": "https://www.amazon.in/dp/B0CD2KY18L"
     },
@@ -1794,7 +1673,7 @@
      "store": "Flipkart",
      "size_kg": 0.4,
      "flavour": "Unflavoured",
-     "price": 849,
+     "price": 999,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nutrabay-pure-micronised-creatine-monohydrate-pre-post-workout-supplement-400-gram/p/itm064f968dcc91c?pid=PSLH2WXFZXUQDS33",
      "third_party": true
@@ -1888,7 +1767,7 @@
      "store": "Flipkart",
      "size_kg": 0.125,
      "flavour": "Unflavoured",
-     "price": 499,
+     "price": 525,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/optimum-nutrition-on-micronised-monohydrate-creatine/p/itm7b7c03cd39451?pid=PSLHCF5XSBHZTPN9",
      "third_party": true
@@ -2009,7 +1888,7 @@
      "store": "Amazon",
      "size_kg": 0.249,
      "flavour": "Unflavoured",
-     "price": 649,
+     "price": 549,
      "seller": "BeastLife (brand)",
      "url": "https://www.amazon.in/dp/B0D3B4WNTD"
     },
@@ -2017,7 +1896,7 @@
      "store": "Flipkart",
      "size_kg": 0.249,
      "flavour": "Unflavoured",
-     "price": 714,
+     "price": 549,
      "seller": "BeastLife",
      "url": "https://www.flipkart.com/beastlife-creatine-monohydrate-83-servings-nabl-lab-tested-micronised/p/itm80e4371e583cf?pid=PSLHF2J4M7QGHYDR"
     }
@@ -2038,7 +1917,7 @@
      "store": "Amazon",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 189,
+     "price": 199,
      "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B0C74LBXV6"
     },
@@ -2120,8 +1999,8 @@
      "store": "Amazon",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 1009,
-     "seller": "GNC IND",
+     "price": 899,
+     "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B07MJ6YHVW"
     }
    ],
@@ -2341,7 +2220,7 @@
      "store": "Amazon",
      "size_kg": 0.4,
      "flavour": "Unflavoured",
-     "price": 719,
+     "price": 683,
      "seller": "GlobalBees Health (HealthyHey)",
      "url": "https://www.amazon.in/dp/B07F8GRZB1"
     },
@@ -2349,7 +2228,7 @@
      "store": "Amazon",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 199,
+     "price": 189,
      "seller": "GlobalBees Health",
      "url": "https://www.amazon.in/dp/B09HX5BR2T"
     }
@@ -2476,7 +2355,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Soya chunks",
-     "price": 146.72,
+     "price": 133.04,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40019482/fortune-soya-chunks-1-kg-pouch/"
     }
@@ -2497,7 +2376,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Soya chunks",
-     "price": 149.5,
+     "price": 132,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/257382/nutrela-soya-chunks-1-kg-pouch/"
     }
@@ -2518,7 +2397,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Moong dal",
-     "price": 119,
+     "price": 125,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/30005420/bb-popular-moong-dal-1-kg-pouch/"
     }
@@ -2560,7 +2439,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Sattu",
-     "price": 166.8,
+     "price": 180,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40046733/bb-royal-sattu-atta-1-kg/"
     }
@@ -2581,7 +2460,7 @@
      "store": "BigBasket",
      "size_kg": 0.5,
      "flavour": "Sattu",
-     "price": 96,
+     "price": 108,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40017084/manna-chana-sattu-refreshing-drink-powder-500-g/"
     }
@@ -2602,7 +2481,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Roasted chana",
-     "price": 175,
+     "price": 155,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40128951/bb-royal-fried-gram-whole-1-kg/"
     },
@@ -2631,7 +2510,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Peanuts",
-     "price": 210,
+     "price": 162,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40287748/super-saver-raw-peanutsgroundnutsshengdana-rich-in-nutrients-minerals-1-kg/"
     }
@@ -2652,7 +2531,7 @@
      "store": "BigBasket",
      "size_kg": 0.2,
      "flavour": "Paneer",
-     "price": 71,
+     "price": 72,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/264679/milky-mist-paneer-premium-fresh-200-g-pouch/"
     }
@@ -2694,7 +2573,7 @@
      "store": "BigBasket",
      "size_kg": 0.2,
      "flavour": "Paneer",
-     "price": 115,
+     "price": 96,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/270620/nandini-paneer-200-g-pouch/"
     }
@@ -2715,7 +2594,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 276,
+     "price": 252,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/150502/fresho-farm-eggs-table-tray-medium-antibiotic-residue-free-30-pcs/",
      "pieces": 30,
@@ -2739,7 +2618,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 408.59,
+     "price": 364,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40211592/eggoz-white-farm-fresh-eggs-omega-3-rich-with-no-ddgs-hormone-steroids-30-pcs/",
      "pieces": 30,
@@ -2874,7 +2753,7 @@
      "store": "Amazon",
      "size_kg": 0.25,
      "flavour": "Tangy Orange",
-     "price": 513,
+     "price": 487,
      "seller": "NAKPRO Nutrition",
      "url": "https://www.amazon.in/dp/B0CD2KDD3R"
     }
@@ -2895,7 +2774,7 @@
      "store": "Amazon",
      "size_kg": 0.125,
      "flavour": "Shikanji",
-     "price": 359,
+     "price": 329,
      "seller": "BeastLife (brand)",
      "url": "https://www.amazon.in/dp/B0F7HRWL2X"
     },
@@ -2903,7 +2782,7 @@
      "store": "Amazon",
      "size_kg": 0.5,
      "flavour": "Tropical Tango",
-     "price": 999,
+     "price": 899,
      "seller": "BeastLife (brand)",
      "url": "https://www.amazon.in/dp/B0GHP8QQVC"
     }
@@ -2954,29 +2833,6 @@
      "seller": "Primarc Pecan",
      "url": "https://www.amazon.in/dp/B0GQ3TF9X8",
      "third_party": true
-    }
-   ]
-  },
-  {
-   "id": "isopure-zero-carb-unflav",
-   "category": "isolate",
-   "brand": "Isopure",
-   "name": "Zero Carb 100% Whey Isolate",
-   "protein_per_100g": 86,
-   "protein_basis": "25 g protein per 29 g scoop (about 35 servings per 1 kg); ingredients: whey protein isolate, soy lecithin",
-   "sweetener": "None",
-   "flags": [
-    "Unflavoured only (Isopure flavours use sucralose)"
-   ],
-   "offers": [
-    {
-     "store": "Amazon",
-     "size_kg": 1,
-     "flavour": "Unflavoured",
-     "price": 7849,
-     "seller": "RK World Infocom",
-     "url": "https://www.amazon.in/dp/B0D17K39TW",
-     "third_party": false
     }
    ]
   },
@@ -3580,6 +3436,26 @@
   {
    "brand": "MyFitFuel Clean Whey Protein Concentrate, Unflavoured 1 kg (new)",
    "reason": "Ingredient list is clean (whey protein concentrate only, 24.2 g protein per scoop as is), but the scoop size isn't stated (only 30 servings per 1 kg) and a buyer review mentions soy lecithin, so it can't be confirmed or ranked fairly yet."
+  },
+  {
+   "brand": "Isopure Zero Carb 100% Whey Isolate, Unflavoured",
+   "reason": "Clean label (unflavoured isolate), but its only listing (Amazon.in B0D17K39TW) shows \"Currently unavailable\" as of 28 Nov; it returns to the Whey isolate table when back in stock."
+  },
+  {
+   "brand": "No False Claims Whey Protein Concentrate, Unflavoured (new)",
+   "reason": "Says no artificial sweeteners and 24 g protein per serving (32 servings per 1 kg), but the ingredient list isn't shown on the Amazon listing and it is a new brand rather than an established one."
+  },
+  {
+   "brand": "One Science Yeast Protein, Rich Chocolate (new)",
+   "reason": "Flavoured, but the sweetener and ingredient list aren't stated on the Amazon listing, and it is sold by a third-party seller."
+  },
+  {
+   "brand": "Hop! Fermented Yeast Protein, Chocolate (new)",
+   "reason": "Says no added sugar and 25 g protein per scoop, but the sweetener, ingredient list and scoop size aren't stated on the listing."
+  },
+  {
+   "brand": "Amazon Basics Creatine Monohydrate 100 g (new)",
+   "reason": "Unflavoured, but the ingredient list isn't shown on the listing and it is a store brand rather than an established sports-nutrition brand."
   }
  ]
 }
