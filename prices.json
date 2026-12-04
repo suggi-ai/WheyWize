@@ -1,17 +1,22 @@
 {
- "checked_at": "2026-12-02T16:56:30+05:30",
+ "checked_at": "2026-12-03T18:33:02+05:30",
  "stores_checked": [
   "Amazon.in",
   "Flipkart",
   "nakpro.com",
   "asitisnutrition.com",
   "naturaltein.in",
+  "livemille.com",
+  "thewholetruthfoods.com",
   "onlywhatsneeded.in",
+  "muscleblaze.com",
   "truebasics.com",
+  "HealthKart",
   "Nutrabay",
-  "Tata 1mg"
+  "Tata 1mg",
+  "BigBasket"
  ],
- "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (2 Dec, evening) re-read every Amazon.in and Flipkart listing live, and re-read the product pages of Nakpro, AS-IT-IS, Naturaltein, Only What's Needed, TrueBasics, Nutrabay and Tata 1mg (all unchanged). The browser connection dropped part-way, so BigBasket, HealthKart, MuscleBlaze, The Whole Truth's own site and Mille's own site were not re-checked this time and keep their midday (2 Dec) prices; no new-product scan was done this run. Changes: The Whole Truth Unflavoured WPC 1 kg on Amazon fell to ₹3,899 and its Flipkart 1 kg rose to ₹4,199; The Whole Truth Light Cocoa on Flipkart rose to ₹2,799 (from a ₹2,285 sale); TrueBasics Clean Raw 1 kg on Flipkart rose to ₹3,899; Nutrova Whey Isolate 4-sachet pack on Amazon fell to ₹719. Removed out-of-stock Flipkart listings for Naturaltein Max Coffee 1 kg and Max Rose Kulfi 1 kg. Flipkart seller names are kept from earlier checks because Flipkart no longer shows the seller in the page source. BigBasket still keeps the 28 Nov price for Tata Sampann Moong Dal 500 g.",
+ "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (3 Dec, evening) re-read every listing live on Amazon.in, Flipkart, all brand sites (Nakpro, AS-IT-IS, Naturaltein, Mille, The Whole Truth, Only What's Needed, MuscleBlaze, TrueBasics), HealthKart, Nutrabay, Tata 1mg and BigBasket; every listing was in stock. Changes: The Whole Truth Unflavoured WPC 1 kg on Amazon went back up to ₹3,999; Foodstrong Raw 1 kg on Amazon fell to ₹2,849; Nakpro Platinum Raw Isolate 1 kg on Amazon fell to ₹4,237; AS-IT-IS ONE 2 kg and 500 g on Amazon fell to ₹5,725 and ₹1,549; Yogabar yeast 500 g on Amazon fell to ₹1,109; Nutrabay creatine 250 g on Amazon fell 8% to ₹506; on Flipkart BeastLife creatine rose 11% (₹299 and ₹549), ON creatine 125 g rose to ₹599, Tata 1mg creatine to ₹481 and Nutrabay creatine 400 g to ₹849; on BigBasket bb Royal fried gram 1 kg fell to ₹166 and Eggoz 30 eggs rose to ₹398. Tata 1mg shows a Care Plan member price (₹3,551) for Nutrabay WPC; the regular price of ₹3,699 is listed here. Flipkart seller names are kept from earlier checks because Flipkart no longer shows the seller in the page source. BigBasket still shows ₹1 for Tata Sampann Moong Dal 500 g (a listing error), so its 28 Nov price is kept.",
  "products": [
   {
    "id": "nakpro-perform",
@@ -195,7 +200,7 @@
      "store": "Amazon",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 2899,
+     "price": 2895,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.amazon.in/dp/B0BPH457FG"
     },
@@ -203,7 +208,7 @@
      "store": "Flipkart",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 2899,
+     "price": 2799,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-raw-concentrate-24g-protein-per-scoop-light-clean-whey/p/itm9d69a70d5f057?pid=PSLGKQKZWRG8PVG9"
     }
@@ -239,7 +244,7 @@
      "store": "Flipkart",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 3499,
+     "price": 3399,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-100-clean-raw-concentrate-whey-protein/p/itmf66a3275aedb3?pid=PSLET4NDF84FHZGV"
     },
@@ -247,7 +252,7 @@
      "store": "Flipkart",
      "size_kg": 2,
      "flavour": "Unflavoured",
-     "price": 6799,
+     "price": 6699,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-100-clean-raw-concentrate-whey-protein/p/itm1e2609a0e60de?pid=PSLF23XUYDWAJQHG"
     },
@@ -263,7 +268,7 @@
      "store": "Flipkart",
      "size_kg": 0.5,
      "flavour": "Unflavoured",
-     "price": 1899,
+     "price": 1799,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-100-clean-raw-concentrate-whey-protein/p/itmad6ecfb40260c?pid=PSLFGHVQETU8NYTY"
     }
@@ -292,7 +297,7 @@
      "store": "Amazon",
      "size_kg": 2,
      "flavour": "Unflavoured",
-     "price": 5860,
+     "price": 5725,
      "seller": "My Nutra Mart",
      "url": "https://www.amazon.in/dp/B083DXW553",
      "third_party": true
@@ -326,7 +331,7 @@
      "store": "Amazon",
      "size_kg": 0.5,
      "flavour": "Unflavoured",
-     "price": 1587,
+     "price": 1549,
      "seller": "My Nutra Mart",
      "url": "https://www.amazon.in/dp/B079T1X861",
      "third_party": true
@@ -487,7 +492,7 @@
      "store": "Amazon",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 3899,
+     "price": 3999,
      "seller": "The Whole Truth",
      "url": "https://www.amazon.in/dp/B0CLCLYJN1"
     },
@@ -503,7 +508,7 @@
      "store": "Flipkart",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 4199,
+     "price": 3999,
      "seller": "The Whole Truth",
      "url": "https://www.flipkart.com/whole-truth-whey-protein/p/itm296545f9afc52?pid=PSLGUYGWXBZZCMJE"
     },
@@ -684,7 +689,7 @@
      "store": "Tata 1mg",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 3799,
+     "price": 3699,
      "seller": "Nutrabay Retail Pvt. Ltd.",
      "url": "https://www.1mg.com/otc/nutrabay-whey-concentrate-protein-for-muscle-recovery-no-added-sugar-powder-unflavoured-otc536796"
     }
@@ -706,7 +711,7 @@
      "store": "Amazon",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 2999,
+     "price": 2849,
      "seller": "Amazon Retail",
      "url": "https://www.amazon.in/dp/B0D4DZKX94"
     }
@@ -914,7 +919,7 @@
      "store": "Amazon",
      "size_kg": 2,
      "flavour": "Vanilla + Chocolate",
-     "price": 6736,
+     "price": 6735,
      "seller": "Naturaltein (brand)",
      "url": "https://www.amazon.in/dp/B0GTQ8JNT3",
      "pack_note": "Combo: 1 kg Vanilla + 1 kg Chocolate"
@@ -974,7 +979,7 @@
      "store": "Amazon",
      "size_kg": 1,
      "flavour": "Light Cocoa",
-     "price": 4749,
+     "price": 4755,
      "seller": "The Whole Truth",
      "url": "https://www.amazon.in/dp/B0CLB6K6Y6"
     },
@@ -1006,7 +1011,7 @@
      "store": "Amazon",
      "size_kg": 0.5,
      "flavour": "Light Cocoa",
-     "price": 2479,
+     "price": 2799,
      "seller": "The Whole Truth",
      "url": "https://www.amazon.in/dp/B0HDT27TFJ"
     }
@@ -1121,7 +1126,7 @@
      "store": "Amazon",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 2811,
+     "price": 2639,
      "seller": "Amazon Retail",
      "url": "https://www.amazon.in/dp/B0H34X873X",
      "pack_note": "1,000 g listed as 2 items"
@@ -1187,7 +1192,7 @@
      "store": "Flipkart",
      "size_kg": 0.5,
      "flavour": "Unflavoured",
-     "price": 899,
+     "price": 949,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/yogabar-fermented-31g-protein-powderpdcaas-1absorption-no-bloating-gut-friendly-yeast/p/itm461f1cc27f975?pid=PSLHZHWQDGMNGDS8",
      "third_party": true
@@ -1205,7 +1210,7 @@
      "store": "Amazon",
      "size_kg": 0.5,
      "flavour": "Unflavoured",
-     "price": 1149,
+     "price": 1109,
      "seller": "Yogabar",
      "url": "https://www.amazon.in/dp/B0H5BZQY2K"
     }
@@ -1225,7 +1230,7 @@
      "store": "Flipkart",
      "size_kg": 0.5,
      "flavour": "Chocolate",
-     "price": 899,
+     "price": 949,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/yogabar-fermented-26g-protein-powderpdcaas-1absorption-no-bloating-gut-friendly-yeast/p/itm5b9950f31ea29?pid=PSLHZHWQN6MCZBCW",
      "third_party": true
@@ -1609,7 +1614,7 @@
      "store": "Amazon",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 252,
+     "price": 247,
      "seller": "My Nutra Mart",
      "url": "https://www.amazon.in/dp/B07Q8JJLFL",
      "third_party": true
@@ -1631,7 +1636,7 @@
      "store": "Amazon",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 250,
+     "price": 251,
      "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B09VP6HL5J"
     },
@@ -1639,7 +1644,7 @@
      "store": "Amazon",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 549,
+     "price": 506,
      "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B07W95BV9H"
     },
@@ -1655,7 +1660,7 @@
      "store": "Flipkart",
      "size_kg": 0.4,
      "flavour": "Unflavoured",
-     "price": 816,
+     "price": 849,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nutrabay-pure-micronised-creatine-monohydrate-pre-post-workout-supplement-400-gram/p/itm064f968dcc91c?pid=PSLH2WXFZXUQDS33",
      "third_party": true
@@ -1715,6 +1720,17 @@
      "price": 549,
      "seller": "Wellversed (Wellcore brand)",
      "url": "https://www.flipkart.com/wellcore-micronised-monohydrate-creatine/p/itm332fcc7efb02b?pid=PSLGNAX3SZHHGRRG"
+    },
+    {
+     "store": "Amazon",
+     "size_kg": 0.018,
+     "flavour": "Unflavoured",
+     "price": 149,
+     "seller": "Wellversed (brand)",
+     "url": "https://www.amazon.in/dp/B0FKBFZXXP",
+     "kind": "sachet",
+     "sachet_count": 6,
+     "sachet_g": 3
     }
    ],
    "flavoured": false
@@ -1989,7 +2005,7 @@
      "store": "Amazon",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 499,
+     "price": 498,
      "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B0B97JMMK4"
     },
@@ -2086,7 +2102,7 @@
      "store": "Flipkart",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 519,
+     "price": 467,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-micronised-monohydrate-creatine/p/itmb08422786eff2?pid=PSLEFFGXKSA9QXRN"
     },
@@ -2094,7 +2110,7 @@
      "store": "Flipkart",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 949,
+     "price": 854,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-micronised-monohydrate-creatine/p/itm9b2dfc14325e7?pid=PSLEMK9FWGVYSFP2"
     }
@@ -2117,7 +2133,7 @@
      "store": "Amazon",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 2499,
+     "price": 2495,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.amazon.in/dp/B01M0IP8NT"
     },
@@ -2125,7 +2141,7 @@
      "store": "Flipkart",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 1299,
+     "price": 1199,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-creapro-creatine-monohydrate-powder-creapure/p/itme8be1f0f22801?pid=PSLFWAG6HP6DF35X"
     },
@@ -2133,7 +2149,7 @@
      "store": "Flipkart",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 2499,
+     "price": 2399,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-creapro-creatine-monohydrate-powder-creapure/p/itm527884e5da61a?pid=PSLEMXJQUVAPHYDX"
     }
@@ -2447,7 +2463,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Sattu",
-     "price": 171,
+     "price": 166.5,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40046733/bb-royal-sattu-atta-1-kg/"
     }
@@ -2489,7 +2505,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Roasted chana",
-     "price": 193.92,
+     "price": 166,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40128951/bb-royal-fried-gram-whole-1-kg/"
     },
@@ -2602,7 +2618,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 263,
+     "price": 256,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/150502/fresho-farm-eggs-table-tray-medium-antibiotic-residue-free-30-pcs/",
      "pieces": 30,
@@ -2626,7 +2642,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 370,
+     "price": 398,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40211592/eggoz-white-farm-fresh-eggs-omega-3-rich-with-no-ddgs-hormone-steroids-30-pcs/",
      "pieces": 30,
@@ -2717,8 +2733,9 @@
      "size_kg": 0.1,
      "flavour": "Citrus Orange",
      "price": 549,
-     "seller": "RK World Infocom",
-     "url": "https://www.amazon.in/dp/B0GF33723C"
+     "seller": "Touchstone Teleservices Pvt Ltd",
+     "url": "https://www.amazon.in/dp/B0GF33723C",
+     "third_party": true
     },
     {
      "store": "Amazon",
@@ -2782,7 +2799,7 @@
      "store": "Amazon",
      "size_kg": 0.125,
      "flavour": "Shikanji",
-     "price": 499,
+     "price": 329,
      "seller": "BeastLife (brand)",
      "url": "https://www.amazon.in/dp/B0F7HRWL2X"
     },
@@ -2931,7 +2948,7 @@
      "store": "Amazon",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 4449,
+     "price": 4237,
      "seller": "NAKPRO Nutrition",
      "url": "https://www.amazon.in/dp/B0793S1K16"
     }
@@ -3035,7 +3052,7 @@
      "store": "Amazon",
      "size_kg": 2,
      "flavour": "Unflavoured",
-     "price": 11498,
+     "price": 11499,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.amazon.in/dp/B08L125CB5"
     },
@@ -3043,7 +3060,7 @@
      "store": "Flipkart",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 5799,
+     "price": 5699,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-100-clean-raw-isolate-27g-protein-per-scoop-easy-digest-whey/p/itm2830cff550c86?pid=PSLEPKW8THM2XNFR"
     },
@@ -3051,7 +3068,7 @@
      "store": "Flipkart",
      "size_kg": 0.5,
      "flavour": "Unflavoured",
-     "price": 2999,
+     "price": 2899,
      "seller": "Bright Lifecare (brand)",
      "url": "https://www.flipkart.com/muscleblaze-100-clean-raw-isolate-27g-protein-per-scoop-easy-digest-whey/p/itm479671ebbdbd3?pid=PSLG35ZDURBNFHKB"
     }
@@ -3500,6 +3517,22 @@
   {
    "brand": "Bigmuscles Nutrition Clean Yeast Protein Isolate, Unflavoured 1 kg (new)",
    "reason": "Ingredients are clean (fermented yeast protein isolate only), but the listing's figures don't agree: 33 g protein per 37 g scoop (89%) vs 24 servings per 1 kg, so protein per 100 g can't be confirmed yet."
+  },
+  {
+   "brand": "BIOTANE HYPD Yeast Protein, Unflavoured 500 g (new on Amazon)",
+   "reason": "Ingredients read (HYPD fermented yeast protein only, 24 g protein per serving), but it is a new small brand and the serving size is not clearly stated on the listing."
+  },
+  {
+   "brand": "Tata 1mg Ultra Clean Whey Protein (isolate + concentrate) (new on Flipkart)",
+   "reason": "Isolate + concentrate blend; the ingredient list and sweetener could not be read from the Flipkart listing."
+  },
+  {
+   "brand": "Happy Organs Whey Protein Concentrate, Stevia Sweetened (new on Flipkart)",
+   "reason": "Small new brand; ingredients and protein per serving could not be confirmed from the listing."
+  },
+  {
+   "brand": "Steadfast Nutrition Wheylo Whey Protein Concentrate with Coconut Milk Powder (new on Flipkart)",
+   "reason": "Whey concentrate blended with coconut milk powder for keto diets; the ingredient list, sweetener and protein per serving couldn't be read from the Flipkart listing."
   }
  ]
 }
