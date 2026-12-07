@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T16:51:55+05:30",
+ "checked_at": "2026-12-06T12:03:26+05:30",
  "stores_checked": [
   "Flipkart",
   "nakpro.com",
@@ -15,7 +15,7 @@
   "Tata 1mg",
   "BigBasket"
  ],
- "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (5 Dec, afternoon) re-read every Flipkart listing, the Nakpro, AS-IT-IS, Naturaltein, Mille, The Whole Truth and Only What's Needed brand sites, MuscleBlaze.com, TrueBasics.com, HealthKart, Nutrabay, Tata 1mg and BigBasket live in the browser; everything checked is in stock. Not re-checked: Amazon.in, because the browser blocks Amazon pages and Amazon refuses automated page fetches, so Amazon prices are still from the 4 Dec evening check. Changes: on BigBasket, Fortune Soya Chunks 1 kg rose 17% to ₹144.48, Eggoz eggs (30) rose 5% to ₹418, Manna Chana Sattu 500 g rose to ₹96 and BB Royal Sattu Atta 1 kg fell 5% to ₹159. All other prices checked are unchanged. Added: a Flipkart offer for SuperYou Pro Creatine, Unflavoured 100 g, ₹299 (sold by MYTHANGLORYRetail, third-party). The AS-IT-IS creatine listings on Flipkart sold by MyNutraMart are now marked third-party, like the AS-IT-IS whey listings from the same seller. No new products were added. Tata 1mg shows a member price for Nutrabay WPC; the regular price of ₹3,699 is listed here. BigBasket still shows ₹1 for Tata Sampann Moong Dal 500 g (a listing error), so its 28 Nov price is kept.",
+ "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (6 Dec, midday) re-read every Flipkart listing, the Nakpro, AS-IT-IS, Naturaltein, Mille, The Whole Truth and Only What's Needed brand sites, MuscleBlaze.com, TrueBasics.com, HealthKart, Nutrabay, Tata 1mg and BigBasket live in the browser; everything checked is in stock. Not re-checked: Amazon.in, because the browser blocks Amazon pages, so Amazon prices are still from the 4 Dec evening check. Changes: on Flipkart, The Whole Truth Unflavoured Whey 1 kg rose 5% to ₹4,199 and is now sold by The Whole Truth itself (no longer a third-party seller); AS-IT-IS ONE Creatine 150 g rose 5% to ₹349 (now sold by MyNutraMart) and 500 g rose 5% to ₹874. On BigBasket, Eggoz eggs (30) rose 8% to ₹449.65. All other prices checked are unchanged. Added: a Flipkart offer for The Whole Truth Unflavoured Whey 500 g, ₹2,263, sold by The Whole Truth. No new products were added; the new Flipkart listings seen (small creatine brands such as Primemuscle, End2End, HILPHY, AITHEN, HMZA, kyora and Muscle Garage, and Healthoxide Women's Protein) are not established sports-nutrition brands or are already listed as left out. Tata 1mg shows a member price for Nutrabay WPC; the regular price of ₹3,699 is listed here. BigBasket still shows ₹1 for Tata Sampann Moong Dal 500 g (a listing error), so its 28 Nov price is kept.",
  "products": [
   {
    "id": "nakpro-perform",
@@ -507,10 +507,17 @@
      "store": "Flipkart",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 3999,
-     "seller": "MYTHANGLORYRetail",
-     "url": "https://www.flipkart.com/whole-truth-whey-protein/p/itm296545f9afc52?pid=PSLGUYGWXBZZCMJE",
-     "third_party": true
+     "price": 4199,
+     "seller": "The Whole Truth (brand)",
+     "url": "https://www.flipkart.com/whole-truth-whey-protein/p/itm296545f9afc52?pid=PSLGUYGWXBZZCMJE"
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 0.5,
+     "flavour": "Unflavoured",
+     "price": 2263,
+     "seller": "The Whole Truth (brand)",
+     "url": "https://www.flipkart.com/whole-truth-protein-powder-unflvdpro-concentrate-500gm-whey/p/itm0dbb30b832ffa?pid=PSLHQVDSTEZRGVHA"
     },
     {
      "store": "thewholetruthfoods.com",
@@ -1569,8 +1576,8 @@
      "store": "Flipkart",
      "size_kg": 0.15,
      "flavour": "Unflavoured",
-     "price": 331,
-     "seller": "MYTHANGLORYRetail",
+     "price": 349,
+     "seller": "MyNutraMart",
      "url": "https://www.flipkart.com/as-it-is-nutrition-one-monohydrate-enhanced-muscle-strengt-creatine/p/itm1c9aa7edd22d9?pid=PSLGV3TCUQU4XZZJ",
      "third_party": true
     },
@@ -1603,7 +1610,7 @@
      "store": "Flipkart",
      "size_kg": 0.5,
      "flavour": "Unflavoured",
-     "price": 830,
+     "price": 874,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/as-it-is-nutrition-one-monohydrate-enhanced-muscle-strength-creatine/p/itm65b07a732988b?pid=PSLF3NKGNFQGFHZG",
      "third_party": true
@@ -2648,7 +2655,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 418,
+     "price": 449.65,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40211592/eggoz-white-farm-fresh-eggs-omega-3-rich-with-no-ddgs-hormone-steroids-30-pcs/",
      "pieces": 30,
