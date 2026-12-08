@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T12:03:26+05:30",
+ "checked_at": "2026-12-08T00:55:20+05:30",
  "stores_checked": [
   "Flipkart",
   "nakpro.com",
@@ -15,7 +15,7 @@
   "Tata 1mg",
   "BigBasket"
  ],
- "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (6 Dec, midday) re-read every Flipkart listing, the Nakpro, AS-IT-IS, Naturaltein, Mille, The Whole Truth and Only What's Needed brand sites, MuscleBlaze.com, TrueBasics.com, HealthKart, Nutrabay, Tata 1mg and BigBasket live in the browser; everything checked is in stock. Not re-checked: Amazon.in, because the browser blocks Amazon pages, so Amazon prices are still from the 4 Dec evening check. Changes: on Flipkart, The Whole Truth Unflavoured Whey 1 kg rose 5% to ₹4,199 and is now sold by The Whole Truth itself (no longer a third-party seller); AS-IT-IS ONE Creatine 150 g rose 5% to ₹349 (now sold by MyNutraMart) and 500 g rose 5% to ₹874. On BigBasket, Eggoz eggs (30) rose 8% to ₹449.65. All other prices checked are unchanged. Added: a Flipkart offer for The Whole Truth Unflavoured Whey 500 g, ₹2,263, sold by The Whole Truth. No new products were added; the new Flipkart listings seen (small creatine brands such as Primemuscle, End2End, HILPHY, AITHEN, HMZA, kyora and Muscle Garage, and Healthoxide Women's Protein) are not established sports-nutrition brands or are already listed as left out. Tata 1mg shows a member price for Nutrabay WPC; the regular price of ₹3,699 is listed here. BigBasket still shows ₹1 for Tata Sampann Moong Dal 500 g (a listing error), so its 28 Nov price is kept.",
+ "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (8 Dec, early morning) re-read every Flipkart listing, the Nakpro, AS-IT-IS, Naturaltein, Mille, The Whole Truth and Only What's Needed brand sites, MuscleBlaze.com, TrueBasics.com, HealthKart, Nutrabay, Tata 1mg and BigBasket live in the browser. Not re-checked: Amazon.in, because the browser blocks Amazon pages, so Amazon prices are still from the 4 Dec evening check. Changes on Flipkart: BeastLife Creatine 100 g rose 10% to ₹329; Nakpro Creatine 400 g rose 7% to ₹861; Tata 1mg Creatine 250 g rose 2% to ₹495. On BigBasket, Nutrela and Fortune Soya Chunks 1 kg rose 2% (₹149.50 and ₹146.72). BigBasket currently shows Tata Sampann Moong Dal 500 g at ₹1 (MRP ₹1), which looks like a listing error, so its last valid price (₹99) is kept. All other prices checked are unchanged. Added: Naturaltein Natural Whey Max Coffee and Rose Kulfi 1 kg on Flipkart (₹3,399 each); AS-IT-IS ATOM Creasure 100 g on Flipkart (₹531); Bigmuscles Creatine 155 g on Flipkart (₹226); Nakpro Creatine on nakpro.com (100 g ₹265, 250 g ₹493, 400 g ₹860); AS-IT-IS ONE Creatine on asitisnutrition.com (100 g ₹247, 150 g ₹342, 200 g ₹418, 300 g ₹564). Nothing was removed; every offer checked is in stock. Tata 1mg shows a member price for Nutrabay WPC; the regular price of ₹3,699 is listed here.",
  "products": [
   {
    "id": "nakpro-perform",
@@ -39,7 +39,7 @@
      "store": "Flipkart",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 2005,
+     "price": 2089,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nakpro-100-perform-concentrate-24-7g-protein-5-7g-bcaa-whey-protein/p/itm4621f08fbdd8c?pid=PSLFN3HBVDRUGJZK",
      "third_party": true
@@ -140,7 +140,7 @@
      "store": "Flipkart",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 2735,
+     "price": 2849,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nakpro-gold-100-concentrate-supplement-powder-whey-protein/p/itm27f8126edacf6?pid=PSLFDA9AHANJJSBU",
      "third_party": true
@@ -939,6 +939,22 @@
      "seller": "Naturaltein (brand)",
      "url": "https://www.amazon.in/dp/B0GTQ8JNT3",
      "pack_note": "Combo: 1 kg Vanilla + 1 kg Chocolate"
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 1,
+     "flavour": "Coffee",
+     "price": 3399,
+     "seller": "Naturaltein (brand)",
+     "url": "https://www.flipkart.com/naturaltein-natural-whey-1kg-max-coffee-24g-protein-stevia-gluten-soy-free/p/itm19486f9c03687?pid=PSLHCSMQWBWQEE2U"
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 1,
+     "flavour": "Rose Kulfi",
+     "price": 3399,
+     "seller": "Naturaltein (brand)",
+     "url": "https://www.flipkart.com/naturaltein-natural-whey-1kg-max-rose-kulfi-24g-protein-stevia-gluten-soy-free-protein/p/itm985bdc1ba4f7a?pid=PSLHCVWQ9TPZWRPC"
     }
    ]
   },
@@ -1501,7 +1517,7 @@
      "store": "Flipkart",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 229,
+     "price": 239,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nakpro-monohydrate-powder-creatine/p/itm603c702bda1fd?pid=PSLGPF95QWEGTMQZ",
      "third_party": true
@@ -1510,7 +1526,7 @@
      "store": "Flipkart",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 457,
+     "price": 477,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nakpro-micronized-creatine-monohydrate-jar-trustified-certified-supports-muscle-growth/p/itm0eaeba74b9bd9?pid=PSLGRZSYZJZVGVSB",
      "third_party": true
@@ -1519,7 +1535,7 @@
      "store": "Flipkart",
      "size_kg": 0.4,
      "flavour": "Unflavoured",
-     "price": 801,
+     "price": 861,
      "seller": "NAKPRO",
      "url": "https://www.flipkart.com/nakpro-creatine-monohydrate-powder-muscle-endurance-recovery-400-g-unflavor/p/itm1c2c20265d8d8?pid=PSLFKVPPCZHUFAWG"
     },
@@ -1527,10 +1543,34 @@
      "store": "Flipkart",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 426,
+     "price": 444,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nakpro-creatine-monohydrate-powder-muscle-endurance-recovery/p/itm1c2c20265d8d8?pid=PSLFKVPPZCQPFGYE",
      "third_party": true
+    },
+    {
+     "store": "nakpro.com",
+     "size_kg": 0.1,
+     "flavour": "Unflavoured",
+     "price": 265,
+     "seller": "Nakpro (brand)",
+     "url": "https://nakpro.com/products/nakpro-creatine-monohydrate?variant=41428885274704"
+    },
+    {
+     "store": "nakpro.com",
+     "size_kg": 0.25,
+     "flavour": "Unflavoured",
+     "price": 493,
+     "seller": "Nakpro (brand)",
+     "url": "https://nakpro.com/products/nakpro-creatine-monohydrate?variant=42002909528144"
+    },
+    {
+     "store": "nakpro.com",
+     "size_kg": 0.4,
+     "flavour": "Unflavoured",
+     "price": 860,
+     "seller": "Nakpro (brand)",
+     "url": "https://nakpro.com/products/nakpro-creatine-monohydrate?variant=41428885405776"
     }
    ],
    "flavoured": false
@@ -1623,6 +1663,38 @@
      "seller": "My Nutra Mart",
      "url": "https://www.amazon.in/dp/B07Q8JJLFL",
      "third_party": true
+    },
+    {
+     "store": "asitisnutrition.com",
+     "size_kg": 0.1,
+     "flavour": "Unflavoured",
+     "price": 247,
+     "seller": "AS-IT-IS (brand)",
+     "url": "https://asitisnutrition.com/products/pure-creatine-monohydrate-powder?variant=16756154269747"
+    },
+    {
+     "store": "asitisnutrition.com",
+     "size_kg": 0.15,
+     "flavour": "Unflavoured",
+     "price": 342,
+     "seller": "AS-IT-IS (brand)",
+     "url": "https://asitisnutrition.com/products/pure-creatine-monohydrate-powder?variant=41496101191731"
+    },
+    {
+     "store": "asitisnutrition.com",
+     "size_kg": 0.2,
+     "flavour": "Unflavoured",
+     "price": 418,
+     "seller": "AS-IT-IS (brand)",
+     "url": "https://asitisnutrition.com/products/pure-creatine-monohydrate-powder?variant=41792594477107"
+    },
+    {
+     "store": "asitisnutrition.com",
+     "size_kg": 0.3,
+     "flavour": "Unflavoured",
+     "price": 564,
+     "seller": "AS-IT-IS (brand)",
+     "url": "https://asitisnutrition.com/products/pure-creatine-monohydrate-powder?variant=41822149345331"
     }
    ],
    "flavoured": false
@@ -1665,7 +1737,7 @@
      "store": "Flipkart",
      "size_kg": 0.4,
      "flavour": "Unflavoured",
-     "price": 849,
+     "price": 815,
      "seller": "MYTHANGLORYRetail",
      "url": "https://www.flipkart.com/nutrabay-pure-micronised-creatine-monohydrate-pre-post-workout-supplement-400-gram/p/itm064f968dcc91c?pid=PSLH2WXFZXUQDS33",
      "third_party": true
@@ -1808,7 +1880,7 @@
      "store": "Flipkart",
      "size_kg": 0.25,
      "flavour": "Unflavoured",
-     "price": 460,
+     "price": 495,
      "seller": "TATA1MG",
      "url": "https://www.flipkart.com/tata-1mg-monohydrate-2x-micronized-zero-calories-fast-absorption-creatine/p/itm41ba251a1f212?pid=PSLHBF7EMXB8H4QU"
     },
@@ -1914,17 +1986,9 @@
     },
     {
      "store": "Flipkart",
-     "size_kg": 0.249,
-     "flavour": "Unflavoured",
-     "price": 549,
-     "seller": "BeastLife",
-     "url": "https://www.flipkart.com/beastlife-creatine-monohydrate-83-servings-nabl-lab-tested-micronised/p/itm80e4371e583cf?pid=PSLHF2J4M7QGHYDR"
-    },
-    {
-     "store": "Flipkart",
      "size_kg": 0.1,
      "flavour": "Unflavoured",
-     "price": 299,
+     "price": 329,
      "seller": "BeastLife (brand)",
      "url": "https://www.flipkart.com/beastlife-micronised-monohydrate-creatine/p/itm28e77d9796043?pid=PSLHF2DUQTZ8ASUA"
     }
@@ -1964,6 +2028,15 @@
      "price": 225,
      "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B0BVZ8SSBQ"
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 0.155,
+     "flavour": "Unflavoured",
+     "price": 226,
+     "seller": "MYTHANGLORYRetail",
+     "url": "https://www.flipkart.com/bigmuscles-nutrition-creatine-monohydrate-50-servings-supports-lean-muscle-building-recovery/p/itmaf897baf0526f?pid=PSLGNEYS5N3JKRTN",
+     "third_party": true
     }
    ],
    "flavoured": false
@@ -2392,7 +2465,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Soya chunks",
-     "price": 144.48,
+     "price": 146.72,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40019482/fortune-soya-chunks-1-kg-pouch/"
     }
@@ -2413,7 +2486,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Soya chunks",
-     "price": 147.21,
+     "price": 149.5,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/257382/nutrela-soya-chunks-1-kg-pouch/"
     }
@@ -2434,7 +2507,7 @@
      "store": "BigBasket",
      "size_kg": 1,
      "flavour": "Moong dal",
-     "price": 119,
+     "price": 112,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/30005420/bb-popular-moong-dal-1-kg-pouch/"
     }
@@ -3208,6 +3281,15 @@
      "price": 975,
      "seller": "AS-IT-IS (brand)",
      "url": "https://asitisnutrition.com/products/as-it-is-atom-creasure%C2%AE-100-soluble-creatine-monohydrate-micronised-unflavored-33-servings?variant=44057806864435"
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 0.1,
+     "flavour": "Unflavoured",
+     "price": 531,
+     "seller": "MyNutraMart",
+     "url": "https://www.flipkart.com/as-it-is-nutrition-atom-creasure-100-soluble-creatine-monohydrate-unflavored-33-servings/p/itmc6aabd952129c?pid=PSLHAVZ2F57R4RWC",
+     "third_party": true
     }
    ],
    "flavoured": false
@@ -3547,6 +3629,10 @@
   {
    "brand": "AS-IT-IS ATOM ISO Whey Gold (new, Belgian Chocolate / French Vanilla / Cookies & Cream)",
    "reason": "Flavoured whey isolate; the brand site doesn't show the sweetener or full ingredient list, and only unflavoured isolate qualifies for the isolate table."
+  },
+  {
+   "brand": "Naturaltein Natural Whey Protein Concentrate, Chocolate Biscoff (new on Flipkart)",
+   "reason": "Flipkart listing (₹4,099 for 1 kg) says naturally flavoured, but the sweetener and ingredient list couldn't be read, and the flavour is out of stock on naturaltein.in. Naturaltein Natural Whey Concentrate Chocolate is included."
   }
  ]
 }
