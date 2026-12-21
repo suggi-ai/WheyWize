@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T16:55:00+05:30",
+ "checked_at": "2026-12-20T18:23:00+05:30",
  "stores_checked": [
   "Flipkart",
   "nakpro.com",
@@ -17,7 +17,7 @@
   "Tata 1mg",
   "BigBasket"
  ],
- "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (19 Dec, late afternoon) re-read every Flipkart listing, the Nakpro, AS-IT-IS, Naturaltein, Mille, SuperYou, Yogabar, The Whole Truth and Only What's Needed brand sites, MuscleBlaze.com, TrueBasics.com, HealthKart, Nutrabay, Tata 1mg and BigBasket live in the browser. Not re-checked: Amazon.in, because the browser blocks Amazon pages, so Amazon prices are still from the 4 Dec evening check. Changes since the late-morning check: on BigBasket, fresho! Farm Eggs (30) rose from ₹277 to ₹285 (3%). Every other offer checked was in stock at an unchanged price. The Flipkart and brand-site scan found two new unflavoured creatines (SuperYou Pro Creatine on Flipkart, Naturaltein CREA BOOST on naturaltein.in), but neither shows a readable ingredient list and serving size, so both were added to the excluded list rather than ranked. Yogabar's monk-fruit whey is still sold only as a 680 g pack. The SuperYou Pro Unflavoured Flipkart listing states 26 g protein per 36 g serving (about 72%), lower than the 82% estimate used for this product. BigBasket still shows Tata Sampann Moong Dal 500 g at ₹1 (MRP ₹1), which looks like a listing error, so its last valid price (₹99) is kept. Tata 1mg shows a member price for Nutrabay WPC; the regular price of ₹3,699 is listed here.",
+ "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (20 Dec, evening) re-read every Flipkart listing, the Nakpro, AS-IT-IS, Naturaltein, Mille, SuperYou, Yogabar, The Whole Truth and Only What's Needed brand sites, MuscleBlaze.com, TrueBasics.com, HealthKart, Nutrabay, Tata 1mg and BigBasket live in the browser. Not re-checked: Amazon.in, because the browser blocks Amazon pages, so Amazon prices are still from the 4 Dec evening check. Changes since the 19 Dec afternoon check: The Whole Truth cut prices on its own site, Whey Protein Concentrate 1 kg from ₹3,954 to ₹3,549 (10%) and 2 kg from ₹7,749 to ₹6,949 (10%), Light Cocoa 1 kg from ₹4,695 to ₹4,399 (6%) and 2 kg from ₹8,999 to ₹8,699 (3%); Yogabar Fermented Yeast Protein Chocolate 1 kg (2 × 500 g) on yogabars.in fell from ₹1,799 to ₹1,699 (6%); on BigBasket, fresho! Farm Eggs (30) fell from ₹285 to ₹280 (2%). Every other offer checked was in stock at an unchanged price. The Flipkart scan added two listings for products already compared: AS-IT-IS ONE Whey Isolate 2 kg (₹7,889, MyNutraMart) and GNC Pro Performance Creatine 250 g (₹999, third-party seller MYTHANGLORYRetail). No new qualifying products were found. Yogabar's monk-fruit whey is still sold only as a 680 g pack. The SuperYou Pro Unflavoured Flipkart listing states 26 g protein per 36 g serving (about 72%), lower than the 82% estimate used for this product. BigBasket still shows Tata Sampann Moong Dal 500 g at ₹1 (MRP ₹1), which looks like a listing error, so its last valid price (₹99) is kept. Tata 1mg shows a member price for Nutrabay WPC; the regular price of ₹3,699 is listed here.",
  "products": [
   {
    "id": "nakpro-perform",
@@ -535,7 +535,7 @@
      "store": "thewholetruthfoods.com",
      "size_kg": 1,
      "flavour": "Unflavoured",
-     "price": 3954,
+     "price": 3549,
      "seller": "The Whole Truth (brand)",
      "url": "https://thewholetruthfoods.com/products/unflavored-26g-whey-protein-isolate-concentrate?sku_id=38730409"
     },
@@ -543,7 +543,7 @@
      "store": "thewholetruthfoods.com",
      "size_kg": 2,
      "flavour": "Unflavoured",
-     "price": 7749,
+     "price": 6949,
      "seller": "The Whole Truth (brand)",
      "url": "https://thewholetruthfoods.com/products/unflavored-26g-whey-protein-isolate-concentrate?sku_id=38730410"
     },
@@ -1047,7 +1047,7 @@
      "store": "thewholetruthfoods.com",
      "size_kg": 1,
      "flavour": "Light Cocoa",
-     "price": 4695,
+     "price": 4399,
      "seller": "The Whole Truth (brand)",
      "url": "https://thewholetruthfoods.com/products/light-cocoa-24g-whey-protein-isolate-concentrate?sku_id=38730403"
     },
@@ -1055,7 +1055,7 @@
      "store": "thewholetruthfoods.com",
      "size_kg": 2,
      "flavour": "Light Cocoa",
-     "price": 8999,
+     "price": 8699,
      "seller": "The Whole Truth (brand)",
      "url": "https://thewholetruthfoods.com/products/light-cocoa-24g-whey-protein-isolate-concentrate?sku_id=38730404"
     },
@@ -1401,7 +1401,7 @@
      "store": "yogabars.in",
      "size_kg": 1,
      "flavour": "Chocolate",
-     "price": 1799,
+     "price": 1699,
      "seller": "Yogabar (brand)",
      "url": "https://www.yogabars.in/products/fermented-yeast-protein-chocolate?variant=46647914725548",
      "pack_note": "2 × 500 g"
@@ -2319,6 +2319,15 @@
      "price": 799,
      "seller": "RK World Infocom",
      "url": "https://www.amazon.in/dp/B07MJ6YHVW"
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 0.25,
+     "flavour": "Unflavoured",
+     "price": 999,
+     "seller": "MYTHANGLORYRetail",
+     "url": "https://www.flipkart.com/gnc-pro-performance-creatine-monohydrate/p/itm76cba0c16fcd8?pid=PSLFEGPFZZDXHMJZ",
+     "third_party": true
     }
    ],
    "flavoured": false
@@ -2920,7 +2929,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 285,
+     "price": 280,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/150502/fresho-farm-eggs-table-tray-medium-antibiotic-residue-free-30-pcs/",
      "pieces": 30,
@@ -3314,6 +3323,15 @@
      "price": 1859,
      "seller": "MyNutraMart",
      "url": "https://www.flipkart.com/as-it-is-nutrition-one-whey-protein-isolate-500g-unflavoured-30g-per-serve/p/itm3486520cfc07b?pid=PSLF3U3NQGAZB3MX",
+     "third_party": true
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 2,
+     "flavour": "Unflavoured",
+     "price": 7889,
+     "seller": "MyNutraMart",
+     "url": "https://www.flipkart.com/as-it-is-nutrition-one-whey-protein-isolate-2kg-unflavoured-30g-per-serve/p/itm5d479501b0e9b?pid=PSLFNJ4GGGKVKK8K",
      "third_party": true
     }
    ]
