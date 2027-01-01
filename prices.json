@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T16:54:00+05:30",
+ "checked_at": "2026-12-31T11:14:00+05:30",
  "stores_checked": [
   "Flipkart",
   "nakpro.com",
@@ -17,7 +17,7 @@
   "Tata 1mg",
   "BigBasket"
  ],
- "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (30 Dec, evening) re-read every store live in the browser except Amazon.in, which is blocked for both the browser and web fetch, so Amazon prices are carried over from the 4 Dec evening check. Changes since the 30 Dec late-morning check: on Flipkart, Naturaltein Natural Whey Max Chocolate 1 kg fell from ₹3,349 to ₹3,299, Max Chocolate + Coffee 2 kg from ₹6,657 to ₹6,322, Natural Whey Concentrate Chocolate 1 kg from ₹4,049 to ₹3,899 and YES Protein Pista 2 kg from ₹4,149 to ₹3,958; on BigBasket, Eggoz white eggs (30) rose from ₹327 to ₹348 and fresho! farm eggs (30) went from ₹313 to ₹312. No new qualifying products in the Flipkart and brand-site scan (Amazon could not be scanned). Every other offer checked was in stock at an unchanged price.",
+ "notes": "Prices are the selling price on the product page at the time of the check, before bank offers, coupons and membership prices. Delivery charges and stock depend on your pincode and are shown on the store page. Desi food prices are BigBasket prices (default location, Bengaluru) and vary by city. This check (31 Dec, late morning) re-read every store live in the browser except Amazon.in, which is blocked for the browser, so Amazon prices are carried over from the 4 Dec evening check. Changes since the 30 Dec evening check: on BigBasket, Eggoz white eggs (30) rose from ₹348 to ₹374 and fresho! farm eggs (30) from ₹312 to ₹316. Added: the Yogabar ProClean Whey Concentrate 1 kg on yogabars.in (₹2,670) and the BeastLife unflavoured creatine 249 g (83 servings) on Flipkart (₹549, sold by BeastLife). No other new qualifying products in the Flipkart and brand-site scan (Amazon could not be scanned). Every other offer checked was in stock at an unchanged price.",
  "products": [
   {
    "id": "nakpro-perform",
@@ -600,6 +600,14 @@
      "price": 2670,
      "seller": "Yogabar",
      "url": "https://www.amazon.in/dp/B0DV5D8355"
+    },
+    {
+     "store": "yogabars.in",
+     "size_kg": 1,
+     "flavour": "Unflavoured",
+     "price": 2670,
+     "seller": "Yogabar (brand)",
+     "url": "https://www.yogabars.in/products/proclean-whey-protein-concentrate-1kg?variant=44903421640876"
     },
     {
      "store": "Flipkart",
@@ -2224,6 +2232,15 @@
      "seller": "BeastLife (brand)",
      "url": "https://www.flipkart.com/beastlife-creatine-monohydrate-13-servings-micronised-creatine-nabl-lab-tested/p/itm5b8ffd690398e?pid=PSLHKAHHYMHYHX2V",
      "pack_note": "50 g pack"
+    },
+    {
+     "store": "Flipkart",
+     "size_kg": 0.249,
+     "flavour": "Unflavoured",
+     "price": 549,
+     "seller": "BeastLife (brand)",
+     "url": "https://www.flipkart.com/beastlife-creatine-monohydrate-83-servings-nabl-lab-tested-micronised/p/itma5b5359377812?pid=PSLHF2J4M7QGHYDR",
+     "pack_note": "249 g, 83 servings of 3 g"
     }
    ],
    "flavoured": false
@@ -2963,7 +2980,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 312,
+     "price": 316,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/150502/fresho-farm-eggs-table-tray-medium-antibiotic-residue-free-30-pcs/",
      "pieces": 30,
@@ -2987,7 +3004,7 @@
      "store": "BigBasket",
      "size_kg": 0,
      "flavour": "Eggs",
-     "price": 348,
+     "price": 374,
      "seller": "BigBasket",
      "url": "https://www.bigbasket.com/pd/40211592/eggoz-white-farm-fresh-eggs-omega-3-rich-with-no-ddgs-hormone-steroids-30-pcs/",
      "pieces": 30,
